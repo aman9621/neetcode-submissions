@@ -65,7 +65,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 - **Auto-commit toggle** — enable or disable automatic commits on submission
 - **Status filter** — sync all submissions or accepted only
 - **Rename repository** — rename this repo or start fresh with a new one
-- **Bulk Sync** — push all past solutions at once (rate-limited)
+- **Bulk Sync** — push all past solutions at once (rate-limited).
 
 ---
 
